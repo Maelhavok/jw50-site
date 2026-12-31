@@ -13,6 +13,9 @@
 <meta property="og:url" content="https://jw50wholesale.com/">
 <meta property="og:type" content="website">
 <link rel="icon" href="logo.jpg">
+<meta property="og:image" content="https://jw50wholesale.com/img/phoenix-kimono.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,66 +49,133 @@
 }
 </script>
 <style>
-body{margin:0;font-family:Georgia,serif;color:#1a1a1a;background:#faf8f5;line-height:1.6}
-header{background:#000;color:#fff;text-align:center;padding:36px 20px}
-header img{width:170px;height:170px;border-radius:50%}
-main{max-width:760px;margin:0 auto;padding:24px 20px}
-h1{font-size:1.9em;margin:10px 0}
-h2{border-bottom:2px solid #000;padding-bottom:4px;margin-top:40px}
-.btn{display:inline-block;background:#000;color:#fff;padding:12px 22px;text-decoration:none;margin:8px 8px 0 0;border-radius:4px}
-dt{font-weight:bold;margin-top:14px} dd{margin:4px 0 0 0}
-footer{text-align:center;font-size:.85em;padding:30px 20px;color:#555}
+*{box-sizing:border-box}
+:root{--ink:#0b0b0d;--paper:#f6f4f0;--red:#e63b2e;--teal:#1f8a99;--muted:#6b6b72}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:14px 6vw;background:rgba(11,11,13,.85);backdrop-filter:blur(10px);color:#fff}
+.nav .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em;text-decoration:none}
+.nav .brand img{width:36px;height:36px;border-radius:50%}
+.nav .links a{margin-left:22px;text-decoration:none;font-size:.9em;opacity:.85}
+.nav .links a:hover{opacity:1}
+.hero{background:radial-gradient(circle at 80% 20%,rgba(31,138,153,.45),transparent 45%),radial-gradient(circle at 15% 85%,rgba(230,59,46,.35),transparent 40%),var(--ink);color:#fff;padding:90px 6vw 100px;display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.25em;font-size:.75em;color:#9fd9e1;font-weight:700}
+h1{font-size:clamp(2.4em,5.5vw,4.4em);line-height:1.02;margin:14px 0 18px;font-weight:800;letter-spacing:-.02em}
+h1 em{font-family:'Playfair Display',serif;font-weight:600;color:var(--red)}
+.hero p{font-size:1.12em;color:#d6d6da;max-width:520px}
+.hero .art{position:relative}
+.hero .art img{width:100%;max-width:400px;display:block;margin:0 auto;border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700;margin:10px 10px 0 0;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--red);color:#fff}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.btn.dark{background:var(--ink);color:#fff}
+section{padding:80px 6vw}
+.wrap{max-width:1100px;margin:0 auto}
+h2{font-size:clamp(1.8em,3.5vw,2.6em);margin:0 0 10px;font-weight:800;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 36px;max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:#fff;border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.06);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 40px rgba(0,0,0,.12)}
+.card img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;background:#eceae6}
+.card div{padding:14px 16px;font-weight:700;font-size:.95em}
+.card span{display:block;font-weight:400;color:var(--muted);font-size:.85em}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feat{background:#fff;border-radius:18px;padding:28px}
+.feat h3{margin:0 0 8px;font-size:1.1em}
+.feat p{margin:0;color:var(--muted)}
+.dot{width:38px;height:38px;border-radius:12px;margin-bottom:16px}
+.wholesale{background:var(--ink);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.wholesale .sub{color:#b9b9c0}
+.wholesale ul{list-style:none;padding:0;margin:0}
+.wholesale li{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);font-weight:500}
+.wholesale li b{color:#9fd9e1}
+.news{text-align:center}
+.news .sub{margin:0 auto 24px}
+details{background:#fff;border-radius:14px;padding:18px 22px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{background:var(--ink);color:#b9b9c0;text-align:center;padding:40px 6vw;font-size:.88em}
+footer a{color:#fff}
+footer .tag{display:block;margin-top:8px;letter-spacing:.25em;color:#fff;font-weight:700;font-size:.8em}
+@media(max-width:860px){.hero,.wholesale{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.feats{grid-template-columns:1fr}.nav .links a:not(.shop){display:none}.wholesale{padding:34px}}
+.top{background:var(--ink);color:#fff;padding:40px 6vw 10px;display:flex;align-items:center;gap:28px}
+.top .logo{width:230px;height:230px;flex:0 0 230px;border-radius:50%;box-shadow:0 0 60px rgba(159,217,225,.25)}
+.newitems{flex:1;min-width:0}
+.newitems .eyebrow{display:block;margin-bottom:12px}
+.strip{display:flex;gap:14px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}
+.strip a{flex:0 0 150px;text-decoration:none;color:#fff;scroll-snap-align:start}
+.strip img{width:150px;height:200px;object-fit:cover;border-radius:14px;display:block;background:#222}
+.strip span{display:block;font-size:.8em;margin-top:6px;opacity:.85}
+.hero{padding-top:50px}
+@media(max-width:860px){.top{flex-direction:column;align-items:flex-start}.top .logo{width:150px;height:150px;flex-basis:150px;align-self:center}.strip a{flex-basis:130px}.strip img{width:130px;height:175px}}
 </style>
 </head>
 <body>
-<header><img src="logo.jpg" alt="JW50 Clothing logo: Fashion Lifestyle Movement"></header>
-<main>
-<h1>JW50: wearable art, made to order</h1>
+<nav class="nav"><a class="brand" href="#"><img src="logo.jpg" alt="JW50 logo">JW50</a><div class="links"><a href="#shop">Shop</a><a href="#wholesale">Wholesale</a><a href="#about">About</a><a class="shop" href="https://legaleriste.com/jw50">Shop now</a></div></nav>
+
+<div class="top">
+<img class="logo" src="logo.jpg" alt="JW50 Clothing logo: Fashion Lifestyle Movement">
+<div class="newitems"><span class="eyebrow">New items</span>
+<div class="strip">
+<a href="https://legaleriste.com/jw50"><img src="img/phoenix-kimono.jpg" alt="Phoenix Long Satin Kimono"><span>Phoenix Long Satin Kimono</span></a>
+<a href="https://legaleriste.com/jw50"><img src="img/elani-kimono.jpg" alt="Elani Kimono"><span>Elani Kimono</span></a>
+<a href="https://legaleriste.com/jw50"><img src="img/phoenix-kimono-2.jpg" alt="Phoenix Long Satin Kimono, Art Deluxe 2"><span>Phoenix Kimono, Art Deluxe 2</span></a>
+<a href="https://legaleriste.com/jw50"><img src="img/aspen-scarf.jpg" alt="Aspen Scarf"><span>Aspen Scarf</span></a>
+</div></div>
+</div>
+
+<header class="hero">
+<div>
+<div class="eyebrow">Fashion Lifestyle Movement</div>
+<h1>JW50: wearable art, <em>made to order</em></h1>
 <p>JW50 prints independent artists' work on tees, UV-reactive kimonos, activewear, scarves, earrings and headbands. Every piece is made when you order it, and every customer who wears one helps build the movement.</p>
-<a class="btn" href="https://legaleriste.com/jw50">Shop the collection</a>
-<a class="btn" href="mailto:jw50wholesale@gmail.com?subject=Wholesale%20inquiry">Wholesale inquiries</a>
+<a class="btn primary" href="https://legaleriste.com/jw50">Shop the collection</a>
+<a class="btn ghost" href="#wholesale">Wholesale for boutiques</a>
+</div>
+</header>
 
+<section id="shop"><div class="wrap">
 <h2>What we make</h2>
-<ul>
-<li><strong>Artist tees:</strong> about 18 designs from independent artists, sizes S to XL</li>
-<li><strong>Kimonos:</strong> UV-reactive, one size</li>
-<li><strong>Scarves:</strong> including the Aspen Scarf, worn by men, women and kids to protect braids and locs</li>
-<li><strong>Activewear, earrings and headbands</strong></li>
-<li><strong>Three-look bundles</strong></li>
-</ul>
-<p>Retail prices start at $39.</p>
+<p class="sub">About 18 artist tee designs in sizes S to XL, UV-reactive kimonos, scarves, activewear, earrings, headbands and three-look bundles. Retail prices start at $39.</p>
+<div class="grid">
+<a class="card" href="https://legaleriste.com/jw50"><img src="img/phoenix-kimono.jpg" alt="Phoenix Long Satin Kimono" loading="lazy"><div>Phoenix Long Satin Kimono<span>Art Delux</span></div></a>
+<a class="card" href="https://legaleriste.com/jw50"><img src="img/elani-kimono.jpg" alt="Elani Kimono" loading="lazy"><div>Elani Kimono<span>Art Deluxe 2</span></div></a>
+<a class="card" href="https://legaleriste.com/jw50"><img src="img/phoenix-kimono-2.jpg" alt="Phoenix Long Satin Kimono, Art Deluxe 2 print" loading="lazy"><div>Phoenix Long Satin Kimono<span>Art Deluxe 2</span></div></a>
+<a class="card" href="https://legaleriste.com/jw50"><img src="img/aspen-scarf.jpg" alt="Aspen Scarf" loading="lazy"><div>Aspen Scarf<span>Protects braids and locs</span></div></a>
+</div>
+<p style="text-align:center;margin-top:34px"><a class="btn dark" href="https://legaleriste.com/jw50">See the full collection</a></p>
+</div></section>
 
-<h2>The fabric</h2>
-<p>Our kimonos and scarves are built on a French Canadian wool/polyester chiffon foundation: light, flowing and made to show off the art.</p>
+<section style="padding-top:0"><div class="wrap feats">
+<div class="feat"><div class="dot" style="background:var(--red)"></div><h3>The fabric</h3><p>Our kimonos and scarves are built on a French Canadian wool/polyester chiffon foundation: light, flowing and made to show off the art.</p></div>
+<div class="feat"><div class="dot" style="background:var(--teal)"></div><h3>Shipping worldwide</h3><p>We ship from the United States, France and Canada. Shipping cost and delivery time are shown at checkout before you pay.</p></div>
+<div class="feat"><div class="dot" style="background:var(--ink)"></div><h3>Custom tees</h3><p>Want a specific design on tees? Formatting it costs $100.</p></div>
+</div></section>
 
-<h2>Shipping worldwide</h2>
-<p>We ship internationally from the United States, France and Canada. Shipping cost and delivery time are shown at checkout before you pay.</p>
+<section id="wholesale" style="padding-top:0"><div class="wrap wholesale">
+<div><div class="eyebrow">For boutiques</div><h2>Carry JW50 in your shop</h2><p class="sub">Wearable art worn by satisfied customers builds retail. Email us for the line sheet.</p><a class="btn primary" href="mailto:jw50wholesale@gmail.com?subject=Wholesale%20inquiry">Request the line sheet</a></div>
+<ul><li><b>20-unit</b> mixed minimum</li><li><b>About 2 weeks</b> lead time</li><li><b>Consignment</b> available</li><li><b>$100</b> to format a custom tee design</li></ul>
+</div></section>
 
-<h2>For boutiques: wholesale</h2>
-<ul>
-<li>20-unit mixed minimum</li>
-<li>About 2 weeks lead time</li>
-<li>Consignment available</li>
-<li>Custom tees: $100 to format your design</li>
-</ul>
-<p>Email <a href="mailto:jw50wholesale@gmail.com">jw50wholesale@gmail.com</a> for the line sheet.</p>
-
+<section class="news" style="padding-top:0"><div class="wrap">
 <h2>Get new drops first</h2>
-<p>Join the JW50 list for new artist designs, seasonal drops and restocks. About one email a month.</p>
-<a class="btn" href="https://myco.com/a/dKH7l_8GD6P7YX8ylbV0Nw">Join the list</a>
+<p class="sub">Join the JW50 list for new artist designs, seasonal drops and restocks. About one email a month.</p>
+<a class="btn dark" href="https://myco.com/a/dKH7l_8GD6P7YX8ylbV0Nw">Join the list</a>
+</div></section>
 
+<section id="about" style="padding-top:0"><div class="wrap">
 <h2>About</h2>
-<p>JW50 is owned and was founded by James Aaron Wellington in Temple Hills, Maryland. We have no storefront. We sell online and through boutiques.</p>
+<p class="sub">JW50 is owned and was founded by James Aaron Wellington in Temple Hills, Maryland. We have no storefront. We sell online and through boutiques.</p>
+<h2 style="font-size:1.6em;margin-top:30px">Questions</h2>
+<details><summary>Do you ship internationally?</summary><p>Yes, from the US, France and Canada.</p></details>
+<details><summary>What sizes do tees come in?</summary><p>S to XL. Kimonos, scarves, earrings and headbands are one size.</p></details>
+<details><summary>Can I get a custom design on tees?</summary><p>Yes. Formatting a design for tees is $100.</p></details>
+<details><summary>Are the scarves good for braids?</summary><p>Yes. Men, women and kids wear them to protect braids and locs.</p></details>
+<details><summary>How do boutiques order?</summary><p>Email jw50wholesale@gmail.com. The minimum is 20 mixed units.</p></details>
+</div></section>
 
-<h2>Questions</h2>
-<dl>
-<dt>Do you ship internationally?</dt><dd>Yes, from the US, France and Canada.</dd>
-<dt>What sizes do tees come in?</dt><dd>S to XL. Kimonos, scarves, earrings and headbands are one size.</dd>
-<dt>Can I get a custom design on tees?</dt><dd>Yes. Formatting a design for tees is $100.</dd>
-<dt>Are the scarves good for braids?</dt><dd>Yes. Men, women and kids wear them to protect braids and locs.</dd>
-<dt>How do boutiques order?</dt><dd>Email jw50wholesale@gmail.com. The minimum is 20 mixed units.</dd>
-</dl>
-</main>
-<footer>JW50 Wholesale · Owner: James Aaron Wellington · Temple Hills, MD · <a href="https://www.instagram.com/jameswellington210/">Instagram</a> · #JW50 · FASHION LIFESTYLE MOVEMENT</footer>
+<footer>JW50 Wholesale · Owner: James Aaron Wellington · Temple Hills, MD · <a href="https://www.instagram.com/jameswellington210/">Instagram</a> · <a href="mailto:jw50wholesale@gmail.com">jw50wholesale@gmail.com</a> · #JW50<span class="tag">FASHION LIFESTYLE MOVEMENT</span></footer>
 </body>
 </html>
